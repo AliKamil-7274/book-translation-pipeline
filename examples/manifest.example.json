@@ -1,0 +1,55 @@
+{
+  "sourcePdf": "input-book.pdf",
+  "totalPages": 120,
+  "contentEndPage": 118,
+  "totalSections": 3,
+  "totalWords": 11400,
+  "generatedAt": "2025-01-01T00:00:00.000Z",
+  "sections": [
+    {
+      "id": "01_part_one_01_chapter_one_part1",
+      "book": "01_part_one",
+      "bookTitle": "PART ONE",
+      "order": 1,
+      "part": 1,
+      "totalParts": 2,
+      "title": "Chapter One (Part 1/2)",
+      "startPage": 5,
+      "endPage": 22,
+      "wordCount": 5480,
+      "sourceFile": "source/01_part_one/01_chapter_one_part1.txt",
+      "targetFile": "translated/01_part_one/01_chapter_one_part1.md",
+      "status": "reviewed"
+    },
+    {
+      "id": "01_part_one_01_chapter_one_part2",
+      "book": "01_part_one",
+      "bookTitle": "PART ONE",
+      "order": 1,
+      "part": 2,
+      "totalParts": 2,
+      "title": "Chapter One (Part 2/2)",
+      "startPage": 5,
+      "endPage": 22,
+      "wordCount": 5120,
+      "sourceFile": "source/01_part_one/01_chapter_one_part2.txt",
+      "targetFile": "translated/01_part_one/01_chapter_one_part2.md",
+      "status": "translated"
+    },
+    {
+      "id": "02_part_two_01_chapter_two",
+      "book": "02_part_two",
+      "bookTitle": "PART TWO",
+      "order": 1,
+      "part": 1,
+      "totalParts": 1,
+      "title": "Chapter Two",
+      "startPage": 23,
+      "endPage": 27,
+      "wordCount": 800,
+      "sourceFile": "source/02_part_two/01_chapter_two.txt",
+      "targetFile": "translated/02_part_two/01_chapter_two.md",
+      "status": "pending"
+    }
+  ]
+}

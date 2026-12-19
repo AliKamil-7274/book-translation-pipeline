@@ -1,0 +1,58 @@
+{
+  "bookTitle": "Example Book Title",
+  "bookSubtitle": "A Long-Form Translation Project",
+  "author": "Jane Doe",
+  "series": "",
+  "targetLanguage": "tr",
+  "targetLanguageName": "Turkish",
+
+  "inputPdf": "input/book.pdf",
+  "sourceDir": "source",
+  "translatedDir": "translated",
+  "outputDir": "output",
+  "manifestPath": "manifest.json",
+  "glossaryPath": "docs/STYLE_GUIDE_AND_GLOSSARY.md",
+  "maxWordsPerPart": 5500,
+
+  "extraction": {
+    "groups": [
+      { "match": "^FRONT MATTER$", "key": "00_front_matter", "title": "Front Matter" },
+      { "match": "^PART ONE$", "key": "01_part_one", "title": "PART ONE" },
+      { "match": "^PART TWO$", "key": "02_part_two", "title": "PART TWO" },
+      { "match": "^APPENDIX$", "key": "03_appendix", "title": "APPENDIX" }
+    ],
+    "skipTitles": ["^Cover$", "^Title Page$", "^Also By", "^Copyright$"],
+    "stopTitlePattern": "^An Extract from",
+    "runningHeaderPatterns": ["THE EXAMPLE SERIES"],
+    "minRootSectionWords": 15,
+    "maxHeaderFontSize": 18
+  },
+
+  "qa": {
+    "lowRatio": 0.65,
+    "sectionRatioMin": 0.68,
+    "sectionRatioMax": 1.2,
+    "sectionRatioMaxMinWords": 200,
+    "checkCurlyQuotes": true,
+    "checkStraightQuotes": true,
+    "checkTypography": true,
+    "sourceStopwords": ["the", "and", "with", "that", "from", "were", "have", "this", "which", "their"],
+    "autoFixes": [
+      { "name": "Preferred spelling: Foo Term", "pattern": "\\bFoo Tearm\\b", "flags": "g", "replacement": "Foo Term" },
+      { "name": "Compound spelling", "pattern": "\\bsamplecompound\\b", "flags": "g", "replacement": "sample-compound" }
+    ],
+    "termChecks": [
+      { "label": "Deprecated term: Foo Tearm", "pattern": "\\bFoo Tearm\\b", "flags": "g" },
+      { "label": "Deprecated term: samplecompound", "pattern": "\\bsamplecompound\\b", "flags": "gi" }
+    ]
+  },
+
+  "assembly": {
+    "fullBookSlug": "full_book",
+    "tocTitle": "Contents",
+    "coverNote": "Literary Translation — Working Edition",
+    "partSubtitle": "",
+    "pageSize": "A5",
+    "browserPath": ""
+  }
+}

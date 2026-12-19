@@ -1,0 +1,31 @@
+{
+  "name": "long-form-book-translation-qa-pipeline",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automation pipeline for long-form book translation: PDF extraction, chunking, manifest tracking, glossary-guided translation, QA and MD/HTML/PDF assembly.",
+  "keywords": ["translation", "localization", "pdf", "qa", "glossary", "pipeline", "nodejs"],
+  "license": "MIT",
+  "author": "AliKamil-7274 (https://github.com/AliKamil-7274)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AliKamil-7274/book-translation-pipeline.git"
+  },
+  "homepage": "https://github.com/AliKamil-7274/book-translation-pipeline",
+  "bugs": {
+    "url": "https://github.com/AliKamil-7274/book-translation-pipeline/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "extract": "node scripts/extract_pdf.mjs",
+    "status": "node scripts/status.mjs",
+    "mark": "node scripts/mark_status.mjs",
+    "qa:section": "node scripts/qa_section.mjs",
+    "qa:final": "node scripts/final_qa.mjs",
+    "assemble": "node scripts/assemble_book.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
